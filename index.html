@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header displayflex">
+
+        <a class="logo" href="index.html"> <img src="imagenes/logoestrellitas.png" alt="logo de estrella"></a>
+
+        <h1 class="nombre-sitio">glow.</h1>
+
+        <div class="menus">
+            <span class="material-symbols-outlined icono_menu" id="boton">
+               menu
+            </span>
+        <nav id="menu">
+               <span class="material-symbols-outlined" id="cierre">
+                  close
+               </span>
+            <ul class="flexboxdesk">
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="tipodepiel.html">Conoce tu piel</a></li>
+                <li><a href="rutinas.html">Rutinas</a></li>
+                <li><a href="clubdelskincare.html" class="cta-boton">Club del skincare</a></li>
+            </ul>
+            </nav>
+            </div>
+</header>
+ 
+<main>
+     <section id="miModal" class="modal displayflex"> 
+        <div class="modal-contenido">
+            <span class="cerrar-btn cerrar-modal">&times;</span> 
+            <div class="modal-encabezado">               
+            <div class="modal-cuerpo cuadradofondo">
+                <h2 class="texto-inicio ">Formá parte de la comunidad</h2>
+                <p class="texto-inicio ">y enetrate de todas las novedades</p>
+                <form class=" formulario-skincare">
+                   <div class="apartado colorgris">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+    </div>
+            <div class="apartado colorgris">
+        <label for="email">E-Mail:</label>
+        <input type="email" id="email" name="email" placeholder="E-Mail">
+    </div>
+     <input class="boton-informacion boton-rutina" type="submit" value="Suscribirme">
+                </form>
+                <p class="frase">Recibirás un correo para validar tu email.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="seccioncarrusel cuadradofondo">
+            <div class="carousel-section displayflex">
+                <img class="carousel-image-container bordesredondos" src="imagenes/productosordinary.jpg" alt="Imagen de productos de skincare">
+                <img  class="carousel-image-container bordesredondos" src="imagenes/frase-kincare.jpg" alt="Frase de skincare">
+                <img  class="carousel-image-container bordesredondos" src="imagenes/piel-saludable.png" alt="Healthy Skin">
+                <img  class="carousel-image-container bordesredondos" src="imagenes/rutinas.png" alt="Transform your routin">
+            </div>
+            
+         <div class="grid">
+            <h3 class=" titulo-inicios displayflex" >Un poco sobre glow.</h3> 
+            <div class="texto-inicio colorgris">
+                    <p>¿Queres descubrir el secreto para una piel radiante y llena de vida?</p>
+                    <p>El skincare es mucho más que una moda pasajera; es un viaje de ida hacia el bienestar de tu piel, donde cada paso, desde la limpieza hasta la hidratación, te acerca a sentirte más cómodo y seguro en tu propia piel. Acompáñanos en este recorrido y desvela los consejos y trucos que transformarán tu rutina diaria en un ritual de amor propio.</p>
+        </div>
+         </div>
+        </section>
+
+        <section class="horizontal cuadradofondo ">
+            <img class="bordesredondos imagen-cremas" src="imagenes/cremas-horizontal.jpg" alt="cremas de distintas texturas">
+            <div class="proposito bordesredondos colorgris">
+                <h3 class="titulo-inicios displayflex colorgris">PROPÓSITO</h3>
+                <p class="texto-inicio">En Glow Up nuestro objetivo es hacerte parte del mundo del skincare. Queremos desmitificar las rutinas, simplificar la información y empoderarte. </p>
+            </div>
+        </section>
+
+        <section class="frase">
+                <p>¡Da el primer paso hacia una piel increíble!</p>        
+        </section>
+    </main>
+    <footer>
+        <div class="contenedor-redes-footer displayflex">
+            <a href="https://www.instagram.com/" target="_blank" class="icono-red-social displayflex">
+              <img src="imagenes/icono-ig.svg" alt="Icono de Instagram">
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" class="icono-red-social displayflex">
+              <img src="imagenes/icono-tiktok.svg" alt="Icono de TikTok">
+            </a>
+            <a href="https://www.gmail.com/" target="_blank" class="icono-red-social displayflex">
+              <img src="imagenes/icono-mail.svg" alt="Icono de gmail">
+            </a>
+        </div>
+      </footer>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+ <body>
+    <header class="header displayflex">
+    <a class="logo" href="index.html"> <img src="imagenes/logoestrellitas.png" alt="logo"></a>
+
+    <h1 class="nombre-sitio">glow.</h1>
+    
+    <div class="menus">
+        <span class="material-symbols-outlined icono_menu" id="boton">
+           menu
+        </span>
+    <nav id="menu">
+           <span class="material-symbols-outlined" id="cierre">
+              close
+           </span>
+        <ul class="flexboxdesk">
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="tipodepiel.html">Conoce tu piel</a></li>
+            <li><a href="rutinas.html">Rutinas</a></li>
+            <li><a href="charlmeos.html" class="cta-boton">Club del skincare</a></li>
+        </ul>
+        </nav>
+        </div>
+    </header>
+<main>
+<form class="cuadradofondo formulario-skincare">
+    <div class="apartado colorgris">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+    </div>
+
+    <div class="apartado colorgris">
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Apellido">
+    </div>
+
+    <div class="apartado colorgris">
+        <label for="email">E-Mail:</label>
+        <input type="email" id="email" name="email" placeholder="E-Mail">
+    </div>
+
+    <div class="apartado colorgris">
+        <label for="dirección">Dirección:</label>
+        <input type="text" id="dirección" name="dirección" placeholder="Dirección">
+    </div>
+
+    <div class="check-piel colorgris">
+        <p class="sobretitulo-rutinas">Tipo de Piel:</p> 
+        <label class="displayflex">
+            <input type="checkbox" id="piel_normal" name="tipo_piel[]" value="normal"> Piel normal
+        </label>
+        <label class="displayflex">
+            <input type="checkbox" id="piel_grasa" name="tipo_piel[]" value="grasa"> Piel grasa
+        </label>
+         <label class="displayflex">
+            <input type="checkbox" id="piel_seca" name="tipo_piel[]" value="seca"> Piel seca
+        </label>
+         <label class="displayflex">
+            <input type="checkbox" id="piel_mixta" name="tipo_piel[]" value="grasa"> Piel mixta
+        </label>
+        <input type="submit" class="boton-informacion boton-rutina" value="Suscribirme">
+        </div>
+</form>
+</main>
+<script src="js/script.js"></script>
+ </body>
+</html>

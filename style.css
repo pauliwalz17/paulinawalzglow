@@ -1,0 +1,513 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Shrikhand&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat","sand-serif";
+}
+.bordesredondos {
+  border-radius: 0.5em;
+}
+.displayflex {
+  display: flex;
+}
+.colorgris{
+  color: #555;
+}
+header {  
+        align-items:center;
+        justify-content: space-around;
+        background-color: #f0f0f0; 
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); 
+      }
+  ul {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        margin-top: 2em;
+    }
+ul a {
+        text-decoration: none;
+        margin-bottom: 10%;
+        display: block;
+        color: #333;
+     } 
+.menus {
+        position: sticky;
+        z-index: 900;
+        top: 0;
+        right: 0;
+     }
+#menu.menuvisible {
+        background-color: rgba(220, 220, 220, 0.8);
+        width: 75%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: 0;
+        padding: 10%;
+      }
+#menu {
+        text-align: right;
+        font-size: 1.2em
+      }
+#menu, #boton.menuvisible {
+        display: none;
+      }
+#menu.menuvisible, #boton {
+display: block;
+ }
+header .logo img { 
+  width: 2em; 
+}
+.nombre-sitio { 
+  text-align: center;
+  font-size: 1.5em;
+  color: #4b4949;
+  padding: 10px 20px;
+  font-family: "Shrikhand", serif;
+  font-weight: 400;
+  }
+main { 
+    margin: 5% 5% 2% 5%;
+    }
+.titulo-inicios { 
+        justify-content: center; 
+        align-items: center;
+        color:#404046;
+    font-size: 1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+      }
+.carousel-section {
+  overflow-x: auto;
+  gap: 15px; 
+  padding: 15px 0;
+  padding: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.carousel-image-container,
+.producto-imagen img,
+.imagen-cremas img,
+.producto-imagen,
+.apartado {               
+  display: block;
+ }
+.carousel-image-container {
+        width: 90%; 
+        height: 18em;
+        overflow: hidden;
+        flex-shrink: 0; 
+        object-fit: cover;
+}  
+.carousel-image-container img:hover {
+        transform:scale(1.05);
+}
+.cuadradofondo {
+    margin: 5%; 
+    padding: 6%;
+    background-color: #f9f9f9; 
+    border-radius: 5%; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+   .texto-inicio {
+    font-size: 1.15em;
+    line-height: 1.7; 
+    margin-bottom: 15px; 
+    text-align: center;
+    opacity: 0.95;
+  } 
+  .proposito {
+    padding: 15px;
+     flex: 0.5;
+    padding-left: 20px;
+     text-align: center;
+    font-size: 1em;
+    margin-bottom: 15%;
+  }
+  .proposito p { 
+    font-size: 1em;
+    line-height: 1.5;
+    color: #353434;
+    margin-bottom: 10px;
+  }
+  .imagen-cremas  {
+    text-align: center; 
+    width: 90%;
+    margin-bottom: 10%; 
+    }
+.frase { 
+    margin-top: 5%; 
+    color: #404046; 
+    text-align: center;
+    font-size: 0.9em;
+  }
+  .pieles {
+    align-items: center; 
+    text-align: center; 
+}
+.boton-rutina { 
+    text-align: center;
+    font-weight: 500;
+    text-decoration: none;  
+}
+.fotos-prod {
+  justify-content: space-between;
+  margin-top: 4%;
+}
+.sobretitulo-rutinas{
+color: #4e5052;
+font-size: 1em; 
+font-weight: 600;
+margin-top: 5%; 
+}
+.fotos-prod img {
+  width: 32%;
+}
+.lista {
+  list-style-type: decimal;
+  margin:4% 0 6% 0 ;
+  padding-left: 20px;
+  font-size: 0.9em;
+  text-align: left;
+}
+.lista li {
+  margin-bottom: 2%;
+}
+.contenedor-redes-footer {
+  justify-content: center;
+  align-items: center;
+ background-color: #f0f0f0; 
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+padding: 5% 0; 
+}
+.icono-red-social {
+  margin: 0 10px; 
+  width: 20px;
+}
+    .productos-destacados {
+      padding: 20px;
+      text-align: center;
+    }   
+    .productos-lista {
+      display: flex;
+      gap: 20px; 
+      overflow-x: auto; 
+      padding: 20px 0;
+    }
+    .producto {
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+      flex: 0 0 auto; 
+      width: 90%; 
+      margin-bottom: 15%;
+    }
+    .producto-imagen {
+      width: 100%;
+      height: 70%;
+      margin-bottom: 10px;
+    }
+    .producto-imagen img {
+      width: 100%;
+    }
+    .producto-titulo {
+      margin-bottom: 15%; 
+      font-size: 1.2em;
+      color: #333;
+    }
+    .boton-informacion {
+      padding: 2% 5%;
+      font-size: 1em;
+      border-radius: 10px;
+      transition: background-color 0.2s ease;
+      border: none;
+      background-color: #d2d5db; 
+      color: #393939;
+    }
+  .productospage .modal {
+    display: none;
+  }
+  .modal {
+  display: flex;
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+}
+.modal-contenido {
+    position: relative; 
+    padding: 20px;
+    border-radius: 8px;
+}
+.cerrar-modal {
+  color: #aaa;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+    #modal-titulo {
+      margin-bottom: 7%;
+      color: #333;
+    }
+    #modal-detalles {
+      line-height: 1.6;
+    }
+    .palabrasbold {
+      font-weight: bold;
+    }
+.material-symbols-outlined {
+  margin-right: 24px;
+  color: #545454;  
+  font-size: 2em;
+}
+.items li {   
+  align-items: center;  
+  margin: 4% 0 4% 0;
+  padding-left: 20px;
+  font-size: 1em;
+}
+.fotobox {
+  justify-content: center;
+  width: 90%;
+margin: 5% 0 0 5%;
+}
+.acordeon article ,
+.acordeon {
+margin: 5% 0 5% 0;
+   padding: 2%;
+}
+.acordeoncartel {
+  display: none;
+}
+.titulo {
+   justify-content: space-between;
+   background-color: #eaeaea;
+   color: #6a6a6a;
+   width: 100%;
+   padding: 15px;
+   font-size: 1em;
+}
+.formulario-skincare {
+    width: 80%;
+    margin: 3rem auto; 
+    padding: 2.5rem;
+}
+.formulario-skincare > * + * {
+  margin-top: 1.5rem;
+}
+.apartado input[type="text"],
+.apartado input[type="email"] {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.apartado input[type="text"]:focus,
+.apartado input[type="email"]:focus {
+    outline: none;
+    border-color: #86636a; 
+    box-shadow: 0 0 0 3px rgba(232, 122, 144, 0.3);
+}
+.check-piel .sobretitulo-rutinas {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.check-piel label {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 1rem; 
+}
+.check-piel input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.check-piel label::before {
+    content: '';
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    margin-right: 15px;
+    transition: all 0.2s ease;
+}
+.check-piel label:has(input[type="checkbox"]:checked)::before {
+    background-color: #86636a;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>');
+    background-size: 14px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.modal-contenido .texto-inicio {
+  text-transform: uppercase;
+}
+@media screen and (min-width:1280px) {
+.titulo-inicios {
+  font-size: 1.3em;
+}
+  header.header {
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 5%; 
+    height: 80px; 
+}
+  header .menus .icono_menu#boton{
+        display: none;
+    }
+   header .menus #menu{
+        display: flex;
+        position: static;
+        background-color: transparent;
+        padding: 0;
+        overflow-y: visible;
+    }
+    header .menus #menu #cierre {
+        display: none
+    }
+   header .menus #menu ul.flexboxdesk {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    gap: 2.5rem; 
+}
+    header .menus #menu ul li {
+        margin : 0;
+        margin-left: 1.5em;
+    }
+   header .menus #menu ul.flexboxdesk a.cta-boton {
+    color: #ffffff !important; 
+    background-color: #d4d2d3; 
+    padding: 10px 22px;
+    border-radius: 50px; 
+    font-weight: 800;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+  .nombre-sitio {
+    display: flex;
+  }
+      header .logo { 
+        margin-right: 5%; 
+    }
+    header .logo img {
+        width: 3em; 
+    }
+  .modal {
+    justify-content: center;
+    align-items: center;
+  }
+  .infomodal {
+    width: 45%;
+    margin-left: 32%;
+  }
+    .cerrar-modal { 
+        position: absolute;
+    }
+  section.seccioncarrusel {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    grid-template-areas: "titulo titulo"
+                         "texto carrusel";
+    gap: 2rem;
+    align-items: center;
+    padding: 60px 0 60px 5%; 
+}
+.seccioncarrusel .displayflex {
+    grid-area: titulo;
+    padding-right: 5%; 
+}
+.seccioncarrusel .grid {
+    grid-area: texto;
+    padding-right: 5%;
+}
+.seccioncarrusel .carousel-section {
+    grid-area: carrusel;
+}
+.carousel-section {
+    display: grid;
+    grid-auto-flow: column; 
+    grid-auto-columns: 90%; 
+    overflow-x: auto; 
+}
+.carousel-image-container {
+    height: 450px;
+    scroll-snap-align: center; 
+    scroll-snap-stop: always;
+}
+.carousel-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+section.horizontal {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    align-items: center; 
+    gap: 3rem; 
+    padding: 80px 5%; 
+    margin-top: 5%;
+}
+.productos-lista {
+      display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 3) - 20px); 
+}
+.gridpiel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem; 
+    padding: 3rem 5%; 
+}
+.sobretitulo-rutinas {
+font-size: 1.5em;
+}
+.lista {
+font-size: 1.3em;
+}
+.proposito {
+  font-size: 1.3em;
+}
+.compuhorizontal {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr; 
+    align-items: center;
+    gap: 3rem; 
+    grid-template-areas: "imagen info";
+}
+.info-subscripcion {
+    display: flex;
+    flex-direction: column; 
+}
+.compuhorizontal .fotobox {
+    grid-area: imagen;
+}
+.compuhorizontal .info-subscripcion {
+    grid-area: info;
+}
+.acordeon {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.acordeon .sobretitulo-rutinas {
+    grid-column: 1 / -1; 
+    text-align: center;
+}
+.boton-informacion:hover {
+      background-color: #e0e0e0;
+    }
+}
